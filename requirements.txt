@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+streamlit
+plotly
+flask
+flask-cors
+joblib
+tqdm
